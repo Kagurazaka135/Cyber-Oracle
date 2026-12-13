@@ -3,3 +3,5 @@ api_key.txt
 __pycache__/
 *.pyc
 问卦/
+.doc/
+解剖台/
